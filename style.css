@@ -1,0 +1,319 @@
+/* ==========================================================
+   VARIABLES GLOBALES
+   ========================================================== */
+:root {
+  --clr-bg: #0f1216;
+  --clr-bg-light: #f5f7fa;
+  --clr-card: #1a1f26;
+  --clr-card-light: #ffffff;
+  --clr-text: #e6eef6;
+  --clr-text-light: #1c1f23;
+  --clr-muted: #9aa6b2;
+  --clr-muted-light: #4a5568;
+  --clr-accent: #7dd3fc;
+  --clr-accent-hover: #38bdf8;
+
+  /* Button / UI colors that adapt with theme */
+  --btn-bg: var(--clr-accent);
+  --btn-text: #0f172a;
+
+  /* table header background and border colors */
+  --th-bg: rgba(255,255,255,0.08);
+  --border-color: rgba(255,255,255,0.1);
+
+  --ff-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto;
+  --ff-heading: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto;
+
+  --radius: 14px;
+  --max-width: 1000px;
+  --transition: 0.25s ease;
+}
+
+/* ==========================================================
+   DARK / LIGHT MODE
+   ========================================================== */
+body.light {
+  --clr-bg: var(--clr-bg-light);
+  --clr-card: var(--clr-card-light);
+  --clr-text: var(--clr-text-light);
+  --clr-muted: var(--clr-muted-light);
+
+  /* Adjust UI colors for light theme */
+  --btn-bg: #0a84ff;
+  --btn-text: #ffffff;
+  --th-bg: rgba(0,0,0,0.06);
+  --border-color: rgba(0,0,0,0.08);
+}
+
+/* Toggle switch */
+.theme-toggle {
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--clr-accent);
+  margin-left: auto;
+  transition: var(--transition);
+}
+.theme-toggle:hover {
+  color: var(--clr-accent-hover);
+}
+
+/* ==========================================================
+   RESET Y BASE
+   ========================================================== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--clr-bg);
+  color: var(--clr-text);
+  font-family: var(--ff-body);
+  line-height: 1.6;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+main {
+  width: 100%;
+  max-width: var(--max-width);
+}
+
+/* ==========================================================
+   TIPOGRAFÍA GENERAL
+   ========================================================== */
+h1, h2, h3, h4 {
+  font-family: var(--ff-heading);
+  margin-bottom: 1rem;
+  color: var(--clr-text);
+}
+
+h1 { font-size: 2.7rem; font-weight: 700; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.4rem; }
+p  { margin-bottom: 1rem; }
+
+/* ==========================================================
+   NAVBAR
+   ========================================================== */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.nav-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--clr-accent);
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav a {
+  color: var(--clr-text);
+  text-decoration: none;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.nav a:hover {
+  color: var(--clr-accent);
+}
+
+/* ==========================================================
+   MENÚ HAMBURGUESA (MOBILE)
+   ========================================================== */
+.menu-btn {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.menu-btn span {
+  width: 25px;
+  height: 3px;
+  background: var(--clr-text);
+  transition: var(--transition);
+}
+
+@media (max-width: 760px) {
+  .nav ul {
+    position: absolute;
+    top: 70px;
+    right: 25px;
+    background: var(--clr-card);
+    padding: 1rem 2rem;
+    border-radius: var(--radius);
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  }
+
+  .nav ul.active {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: flex;
+  }
+}
+
+/* ==========================================================
+   SECCIONES / CONTENEDORES
+   ========================================================== */
+section {
+  margin-bottom: 5rem;
+}
+
+.card {
+  background: var(--clr-card);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  animation: fadeIn 0.6s ease forwards;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.center {
+  text-align: center;
+}
+
+/* ==========================================================
+   BOTONES
+   ========================================================== */
+.btn {
+  padding: 0.8rem 1.5rem;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn:hover {
+  background: var(--clr-accent-hover);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================
+   TABLAS (CV)
+   ========================================================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+table th {
+  background: var(--th-bg);
+  color: var(--clr-accent);
+  padding: 0.75rem;
+  text-align: left;
+}
+
+table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ==========================================================
+   ANIMACIONES
+   ========================================================== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to   { opacity: 1; transform: translateY(0);   }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-25px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* ==========================================================
+   FOOTER
+   ========================================================== */
+footer {
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 4rem;
+  font-size: 0.9rem;
+  color: var(--clr-muted);
+  border-top: 1px solid var(--border-color);
+}
+
+/* ==========================================================
+   FOTO DE PERFIL
+   ========================================================== */
+
+.photo-profile {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Animación de entrada para la foto */
+@keyframes photoEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(25px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.photo-container {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--clr-accent);
+  box-shadow: var(--shadow);
+
+  /* Aquí aplicamos la animación */
+  animation: photoEntrance 0.9s ease-out forwards;
+}.btn-linkedin {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.7rem 1.3rem;
+  border-radius: 10px;
+  background: #0A66C2;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(10, 102, 194, 0.3);
+}
+
+.btn-linkedin:hover {
+  background: #084a91;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(10, 102, 194, 0.4);
+}

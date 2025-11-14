@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV Profesional — Ricardo Ospina</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+
+  <main>
+
+    <!-- NAVBAR -->
+    <nav class="nav">
+      <div class="nav-logo">MiPortafolio</div>
+
+      <div class="menu-btn" id="menuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul id="navMenu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#">Profesional</a></li>
+        <li><a href="cv2.html">Educación</a></li>
+        <li><a href="cv3.html">Skills</a></li>
+        <li><a class="theme-toggle" id="themeToggle">Modo</a></li>
+      </ul>
+    </nav>
+
+
+    <!-- HEADER DEL CV -->
+    <header class="center">
+      <h1 style="animation: slideIn .6s ease;">
+        Ricardo Ospina
+      </h1>
+      <h3 style="color: var(--clr-accent); margin-top: -10px;">
+        Analista de Datos y Desarrollador Web
+      </h3>
+      <p style="max-width: 700px; margin: 0 auto;">
+        Perfil profesional basado en análisis, desarrollo backend, bases de datos, infraestructura
+        de datos y metodologías ágiles. Experiencia en soluciones empresariales orientadas
+        a resultados y mejora continua.
+      </p>
+    </header>
+
+    <div class="center" style="margin-top: 1rem;">
+      <a href="../index.html" class="btn" style="padding: .6rem 1rem;">Volver al Menú Principal</a>
+    </div>
+
+
+
+    <!-- ABOUT ME -->
+    <section>
+      <h2>Sobre mí</h2>
+
+      <div class="card">
+        <p>
+          Entusiasta de la tecnología, enfocado al análisis, diseño y desarrollo de sistemas de
+          información. Con experiencia en desarrollo Web, multitesteo, backend, administración
+          de bases de datos y Big Data.
+        </p>
+
+        <p>
+          He participado en la creación e implementación de estrategias de Salesforce, DataOp,
+          OpenData y Big Data orientadas al crecimiento empresarial. Además, soy padre de una
+          hija y emprendedor por naturaleza.
+        </p>
+      </div>
+    </section>
+
+
+
+
+    <!-- EXPERIENCIA PROFESIONAL -->
+    <section>
+      <h2 class="center">Experiencia Profesional</h2>
+
+      <div class="grid-2">
+
+        <!-- STILOTEX -->
+        <div class="card">
+          <h3>STILOTEX</h3>
+          <p style="color: var(--clr-muted);">Analista de Software — 2020</p>
+
+          <p>
+            Administrador y analista de datos, encargado de generar reportes, scripts, mantenimiento,
+            mejoras y soporte a aplicativos institucionales.
+          </p>
+
+          <p>
+            <strong>Aplicativos:</strong> SIESA · SINERGY · POWERBY
+          </p>
+
+          <p>
+            <strong>Jefe Directo:</strong> Santiago Matiz — 318 213 1104 <br>
+            <strong>Ingreso:</strong> 25/02/2020 — <strong>Retiro:</strong> 05/11/2020
+          </p>
+        </div>
+
+
+
+        <!-- REDSIS -->
+        <div class="card">
+          <h3>REDSIS</h3>
+          <p style="color: var(--clr-muted);">Gestor de Cambios — 2018</p>
+
+          <p>
+            Desarrollador Backend en aplicaciones web y de escritorio. Encargado de mejoras
+            continuas, análisis de resultados y mesa de ayuda técnica.
+          </p>
+
+          <p>
+            <strong>Aplicativos:</strong> GLPI · .NET Core · SQL Server · Linux
+          </p>
+
+          <p>
+            <strong>Jefe Directo:</strong> Erwin Giraldo — 315 543 9482 <br>
+            <strong>Ingreso:</strong> 01/12/2018 — <strong>Retiro:</strong> 31/01/2020
+          </p>
+        </div>
+
+
+
+        <!-- COREC -->
+        <div class="card">
+          <h3>COREC</h3>
+          <p style="color: var(--clr-muted);">Administrador IT — 2016</p>
+
+          <p>
+            Administración de mesa de ayuda, redatamiento, diseño y desarrollo de intranet,
+            soporte técnico y gestión operativa de TI.
+          </p>
+
+          <p>
+            <strong>Aplicativos:</strong> HTML · JavaScript · SpiceWorks
+          </p>
+
+          <p>
+            <strong>Jefe Directo:</strong> Carlos Aguilón — 350 747 0352 <br>
+            <strong>Ingreso:</strong> 30/01/2016 — <strong>Retiro:</strong> 30/11/2018
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+
+
+    <!-- CONTACTO -->
+    <section>
+      <h2 class="center">Contacto</h2>
+
+      <div class="card center">
+        <p><strong>Email:</strong> drosipina@misena.edu.co</p>
+        <p><strong>Teléfono:</strong> 322 767 3342 — 322 742 8631</p>
+        <p><strong>Ubicación:</strong> Bogotá, Engativá</p>
+
+        <a href="../index.html" class="btn" style="margin-top: 1rem;">
+          Volver al Inicio
+        </a>
+      </div>
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer>
+      © 2025 Mi Portafolio — CV Profesional de Ricardo Ospina
+    </footer>
+
+  </main>
+
+
+
+  <!-- SCRIPT PARA MENÚ + TEMA -->
+  <script>
+    // Menú hamburguesa
+    const menuBtn = document.getElementById("menuBtn");
+    const navMenu = document.getElementById("navMenu");
+
+    menuBtn.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+
+    // Theme toggle with persistence
+    const themeToggle = document.getElementById("themeToggle");
+
+    function applyTheme(theme) {
+      if (theme === 'light') {
+        document.body.classList.add('light');
+        themeToggle.textContent = 'Oscuro';
+      } else {
+        document.body.classList.remove('light');
+        themeToggle.textContent = 'Claro';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    applyTheme(savedTheme);
+
+    themeToggle.addEventListener('click', () => {
+      const isLight = document.body.classList.toggle('light');
+      const theme = isLight ? 'light' : 'dark';
+      localStorage.setItem('theme', theme);
+      themeToggle.textContent = isLight ? 'Oscuro' : 'Claro';
+    });
+  </script>
+
+</body>
+</html>

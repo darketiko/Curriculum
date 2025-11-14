@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV Académico — Ricardo Ospina</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+
+  <main>
+
+    <!-- NAVBAR -->
+    <nav class="nav">
+      <div class="nav-logo">MiPortafolio</div>
+
+      <div class="menu-btn" id="menuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul id="navMenu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="cv1.html">Profesional</a></li>
+        <li><a href="#">Educación</a></li>
+        <li><a href="cv3.html">Skills</a></li>
+        <li><a class="theme-toggle" id="themeToggle">Modo</a></li>
+      </ul>
+    </nav>
+
+
+
+    <!-- HEADER DEL CV -->
+    <header class="center">
+      <h1 style="animation: slideIn .6s ease;">Formación Académica</h1>
+      <h3 style="color: var(--clr-accent); margin-top: -10px;">
+        Ricardo Ospina
+      </h3>
+      <p style="max-width: 650px; margin: 0 auto;">
+        Formación profesional basada en ingeniería de software, análisis de sistemas e
+        infraestructura de datos. Complementado con certificaciones técnicas y formación en
+        herramientas de nube y Big Data.
+      </p>
+    </header>
+
+    <div class="center" style="margin-top: 1rem;">
+      <a href="../index.html" class="btn" style="padding: .6rem 1rem;">Volver al Menú Principal</a>
+    </div>
+
+
+
+
+    <!-- EDUCACIÓN -->
+    <section>
+      <h2 class="center">Educación</h2>
+
+      <div class="grid-2">
+
+        <div class="card">
+          <h3>Ingeniería en Desarrollo de Software</h3>
+          <p><strong>Unipanamericana</strong></p>
+          <p>En curso — Séptimo semestre</p>
+        </div>
+
+        <div class="card">
+          <h3>Tecnólogo en Desarrollo de Sistemas de Información</h3>
+          <p><strong>Fundación Universitaria Colombo Germana</strong></p>
+          <p>Titulado — 2015</p>
+        </div>
+
+        <div class="card">
+          <h3>Técnico en Gestión de Programas y Bases de Datos</h3>
+          <p><strong>INCAP</strong></p>
+          <p>Titulado — 2013</p>
+        </div>
+
+      </div>
+    </section>
+
+
+
+
+    <!-- CERTIFICACIONES -->
+    <section>
+      <h2 class="center">Certificaciones</h2>
+
+      <div class="grid-2">
+
+        <div class="card">
+          <h3>Administración de Plataforma Azure</h3>
+          <p><strong>Microsoft</strong></p>
+          <p>Gestión de infraestructura, despliegues, seguridad y monitoreo.</p>
+        </div>
+
+        <div class="card">
+          <h3>Sistematización de Datos Masivos — Big Data</h3>
+          <p><strong>SENA</strong></p>
+          <p>Manejo de datos a gran escala, pipelines, ETL y análisis.</p>
+        </div>
+
+        <div class="card">
+          <h3>English Dot Works</h3>
+          <p><strong>SENA</strong></p>
+          <p>Fundamentos de comunicación en inglés enfocados al entorno laboral.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+
+
+    <!-- MANEJO DEL INGLÉS -->
+    <section>
+      <h2 class="center">Nivel de Inglés</h2>
+
+      <div class="card">
+        <p><strong>Reading:</strong> B1</p>
+        <div style="height: 10px; background: rgba(255,255,255,0.1); border-radius: 8px;">
+          <div style="
+            width: 75%;
+            height: 10px;
+            background: var(--clr-accent);
+            border-radius: 8px;
+          "></div>
+        </div>
+
+        <p style="margin-top: 1rem;"><strong>Writing:</strong> B1</p>
+        <div style="height: 10px; background: rgba(255,255,255,0.1); border-radius: 8px;">
+          <div style="
+            width: 75%;
+            height: 10px;
+            background: var(--clr-accent);
+            border-radius: 8px;
+          "></div>
+        </div>
+
+        <p style="margin-top: 1rem;"><strong>Speaking:</strong> B1</p>
+        <div style="height: 10px; background: rgba(255,255,255,0.1); border-radius: 8px;">
+          <div style="
+            width: 75%;
+            height: 10px;
+            background: var(--clr-accent);
+            border-radius: 8px;
+          "></div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <!-- CONTACTO -->
+    <section>
+      <h2 class="center">Contacto</h2>
+
+      <div class="card center">
+        <p><strong>Email:</strong> drosipina@misena.edu.co</p>
+        <p><strong>Teléfono:</strong> 322 767 3342 — 322 742 8631</p>
+        <p><strong>Ubicación:</strong> Bogotá — Engativá</p>
+
+        <a href="../index.html" class="btn" style="margin-top: 1rem;">
+          Volver al Inicio
+        </a>
+      </div>
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer>
+      © 2025 Mi Portafolio — CV Académico de Ricardo Ospina
+    </footer>
+
+  </main>
+
+
+
+  <!-- SCRIPT PARA MENÚ + TEMA -->
+  <script>
+    // Menú hamburguesa
+    const menuBtn = document.getElementById("menuBtn");
+    const navMenu = document.getElementById("navMenu");
+
+    menuBtn.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+
+    // Theme toggle with persistence
+    const themeToggle = document.getElementById("themeToggle");
+
+    function applyTheme(theme) {
+      if (theme === 'light') {
+        document.body.classList.add('light');
+        themeToggle.textContent = 'Oscuro';
+      } else {
+        document.body.classList.remove('light');
+        themeToggle.textContent = 'Claro';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    applyTheme(savedTheme);
+
+    themeToggle.addEventListener('click', () => {
+      const isLight = document.body.classList.toggle('light');
+      const theme = isLight ? 'light' : 'dark';
+      localStorage.setItem('theme', theme);
+      themeToggle.textContent = isLight ? 'Oscuro' : 'Claro';
+    });
+  </script>
+
+</body>
+</html>

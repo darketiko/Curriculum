@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Técnico — Ricardo Ospina</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+  <main>
+
+    <!-- NAVBAR -->
+    <nav class="nav">
+      <div class="nav-logo">MiPortafolio</div>
+
+      <div class="menu-btn" id="menuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul id="navMenu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="cv1.html">Profesional</a></li>
+        <li><a href="cv2.html">Educación</a></li>
+        <li><a href="#">Skills</a></li>
+        <li><a class="theme-toggle" id="themeToggle">Modo</a></li>
+      </ul>
+    </nav>
+
+
+
+    <!-- HEADER -->
+    <header class="center">
+      <h1 style="animation: slideIn .6s ease;">Habilidades Técnicas</h1>
+      <h3 style="color: var(--clr-accent); margin-top: -10px;">
+        Ricardo Ospina — Backend • Bases de Datos • Web
+      </h3>
+      <p style="max-width: 680px; margin: 0 auto;">
+        Conjunto de habilidades adquiridas a través de años de experiencia en desarrollo
+        backend, manejo de datos, frameworks modernos y arquitectura de software.
+      </p>
+    </header>
+
+    <div class="center" style="margin-top: 1rem;">
+      <a href="../index.html" class="btn" style="padding: .6rem 1rem;">Volver al Menú Principal</a>
+    </div>
+
+
+
+
+    <!-- BASES DE DATOS -->
+    <section>
+      <h2 class="center">Bases de Datos</h2>
+
+      <div class="grid-2">
+
+        <div class="card">
+          <h3>SQL Server</h3>
+          <p>Experto en modelamiento, optimización, T-SQL, stored procedures y administración avanzada.</p>
+        </div>
+
+        <div class="card">
+          <h3>MySQL</h3>
+          <p>Consultas, vistas, triggers, índices y administración de servidores Linux.</p>
+        </div>
+
+        <div class="card">
+          <h3>PostgreSQL</h3>
+          <p>Tablas relacionales, PL/pgSQL, ajustes de rendimiento y escalabilidad.</p>
+        </div>
+
+        <div class="card">
+          <h3>Cloud Databases</h3>
+          <p>Azure SQL, AWS Aurora, Oracle Cloud, RDS, administración de backups y monitoreo.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+
+
+    <!-- LENGUAJES -->
+    <section>
+      <h2 class="center">Lenguajes de Programación</h2>
+
+      <div class="grid-2">
+
+        <div class="card">
+          <h3>C# & C++</h3>
+          <p>POO, subrutinas, librerías, estructura modular y patrones básicos.</p>
+        </div>
+
+        <div class="card">
+          <h3>Java</h3>
+          <p>Aplicaciones empresariales, MVC, REST y entornos multiplataforma.</p>
+        </div>
+
+        <div class="card">
+          <h3>Visual Basic</h3>
+          <p>Aplicaciones de escritorio, automatización y mantenimiento de sistemas heredados.</p>
+        </div>
+
+        <div class="card">
+          <h3>JavaScript</h3>
+          <p>DOM, APIs, arquitectura por componentes y bases de desarrollo web moderno.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+
+
+    <!-- FRAMEWORKS -->
+    <section>
+      <h2 class="center">Frameworks y Tecnologías</h2>
+
+      <div class="grid-2">
+
+        <div class="card">
+          <h3>.NET Core</h3>
+          <p>Web APIs, servicios backend, autenticación, capas y despliegue.</p>
+        </div>
+
+        <div class="card">
+          <h3>Angular</h3>
+          <p>Componentes, routing, servicios, formularios reactivos e integración API.</p>
+        </div>
+
+        <div class="card">
+          <h3>React</h3>
+          <p>Hooks, SPA, estados globales y consumo de APIs modernas.</p>
+        </div>
+
+        <div class="card">
+          <h3>Ruby on Rails</h3>
+          <p>Diseño rápido de aplicaciones, integración de módulos y arquitectura MVC.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+
+
+    <!-- EXPERIENCIA TÉCNICA -->
+    <section>
+      <h2 class="center">Experiencia Técnica</h2>
+
+      <div class="card">
+        <p>
+          Experiencia en la creación e implementación de librerías, módulos, integración,
+          testeo y despliegue continuo. Desarrollo de reportes automatizados,
+          optimización de consultas SQL y manejo de herramientas de control de versiones.
+        </p>
+
+        <p style="margin-top: 1rem;">
+          Dominio de arquitecturas MVC, REST, MVP y metodologías ágiles (SCRUM y Kanban).
+          Trabajo con pipelines de datos, infraestructura cloud y entornos Linux.
+        </p>
+      </div>
+    </section>
+
+
+
+
+    <!-- CONTACTO -->
+    <section>
+      <h2 class="center">Contacto</h2>
+
+      <div class="card center">
+        <p><strong>Email:</strong> drosipina@misena.edu.co</p>
+        <p><strong>Teléfono:</strong> 322 767 3342 — 322 742 8631</p>
+        <p><strong>Ubicación:</strong> Bogotá — Engativá</p>
+
+        <a href="../index.html" class="btn" style="margin-top: 1rem;">
+          Volver al Inicio
+        </a>
+      </div>
+    </section>
+
+
+
+
+    <!-- FOOTER -->
+    <footer>
+      © 2025 Mi Portafolio — CV Técnico de Ricardo Ospina
+    </footer>
+
+  </main>
+
+
+
+  <!-- SCRIPTS -->
+  <script>
+    // Menú hamburguesa
+    const menuBtn = document.getElementById("menuBtn");
+    const navMenu = document.getElementById("navMenu");
+
+    menuBtn.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+
+    // Theme toggle with persistence
+    const themeToggle = document.getElementById("themeToggle");
+
+    function applyTheme(theme) {
+      if (theme === 'light') {
+        document.body.classList.add('light');
+        themeToggle.textContent = 'Oscuro';
+      } else {
+        document.body.classList.remove('light');
+        themeToggle.textContent = 'Claro';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    applyTheme(savedTheme);
+
+    themeToggle.addEventListener('click', () => {
+      const isLight = document.body.classList.toggle('light');
+      const theme = isLight ? 'light' : 'dark';
+      localStorage.setItem('theme', theme);
+      themeToggle.textContent = isLight ? 'Oscuro' : 'Claro';
+    });
+  </script>
+
+</body>
+</html>
